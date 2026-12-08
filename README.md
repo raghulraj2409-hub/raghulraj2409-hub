@@ -1,6 +1,6 @@
-## Hi there 👋
 
-<!# Hi, I'm Raghul Raj 👋
+
+ Hi, I'm Raghul Raj 👋
 
 🎓 Third-Year Artificial Intelligence and Machine Learning Student
 
